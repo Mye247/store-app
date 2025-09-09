@@ -5,13 +5,16 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
-    "start": "next start"
+    "start": "next start",
+    "types": "npx supabase gen types --lang=typescript --project-id xgyflxzmccqegejfrldu --schema public > database.types.ts"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.57.3",
     "@tanstack/react-query": "^5.87.1",
     "next": "15.5.2",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "supabase": "^2.40.7",
     "zustand": "^5.0.8"
   },
   "devDependencies": {
